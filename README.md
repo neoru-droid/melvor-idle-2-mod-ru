@@ -1,5 +1,5 @@
 <!-- NEORU_EN_START -->
-[Русский ↓](#user-content-ru) · [English Showcase](https://neoru-droid.github.io/en/games/melvor-idle-2/)
+[Русский ↓](#user-content-ru) · [English Showcase](https://neoru-droid.com/en/games/melvor-idle-2/)
 
 # Melvor Idle 2 - Runic Master's Chest Mod Menu v1.0 [EN / RU]
 
@@ -35,8 +35,8 @@ In-game **Runic Master's Chest** overlay (`v1.0`, built-in `EN / RU` switcher), 
 
 ## Links
 
-- [English Showcase (video demo & screenshots)](https://neoru-droid.github.io/en/games/melvor-idle-2/)
-- [All games catalog](https://neoru-droid.github.io/en/)
+- [English Showcase (video demo & screenshots)](https://neoru-droid.com/en/games/melvor-idle-2/)
+- [All games catalog](https://neoru-droid.com/en/)
 <!-- NEORU_EN_END -->
 
 ---
@@ -45,7 +45,7 @@ In-game **Runic Master's Chest** overlay (`v1.0`, built-in `EN / RU` switcher), 
 
 # Melvor Idle 2 - Мод-меню «Рунная Шкатулка Мастера» v1.0 [EN / RU]
 
-[Страница игры и видео-демо](https://neoru-droid.github.io/games/melvor-idle-2/) · [Все проекты](https://neoru-droid.github.io/)
+[Страница игры и видео-демо](https://neoru-droid.com/games/melvor-idle-2/) · [Все проекты](https://neoru-droid.com/)
 
 Внутриигровая **«Рунная Шкатулка Мастера»** (`v1.0`, встроенный переключатель языка `EN / RU`), двуязычная таблица Cheat Engine (`.CT`) и набор из 2 сохранений для **Melvor Idle 2: A RuneScape Adventure** (`v0.11.7-alpha`, сборка Steam `27079290`). Работает без стороннего мод-лоадера, поддерживает Windows и Steam Deck (`1280x800` масштаб `80%`, вызов `L3 + R3`) и полностью совместимо с моим [русификатором](https://github.com/neoru-droid/melvor-idle-2-ru).
 
